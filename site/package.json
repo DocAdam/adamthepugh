@@ -12,6 +12,7 @@
     "deploy": "docusaurus deploy --skip-build",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
+    "sync:zoo": "node scripts/sync-zoo-proposal.cjs",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids"
   },

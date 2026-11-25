@@ -1,5 +1,5 @@
 // @ts-check
-const {redirectGroups} = require('./route-contract.cjs');
+const {redirectGroups, zooProposalRoute} = require('./route-contract.cjs');
 
 const config = {
   title: 'Adam Pugh',
@@ -34,12 +34,12 @@ const config = {
 
   plugins: [
     [
-      require.resolve('@docusaurus/plugin-client-redirects'),
+      '@docusaurus/plugin-client-redirects',
       {
         redirects: redirectGroups,
       },
     ],
-    require.resolve('./scripts/check-links-plugin.cjs'),
+    './scripts/check-links-plugin.cjs',
   ],
 
   presets: [
@@ -47,7 +47,7 @@ const config = {
       'classic',
       ({
         docs: {
-          sidebarPath: require.resolve('./sidebars.js'),
+          sidebarPath: './sidebars.js',
           routeBasePath: '/',
           sidebarCollapsible: true,
           sidebarCollapsed: false,
@@ -58,10 +58,10 @@ const config = {
           anonymizeIP: true,
         },
         sitemap: {
-          ignorePatterns: ['/docs/**'],
+          ignorePatterns: ['/docs/**', zooProposalRoute],
         },
         theme: {
-          customCss: require.resolve('./src/css/custom.css'),
+          customCss: './src/css/custom.css',
         },
       }),
     ],

@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "label": "Generated content snapshot for the Zoo documentation proposal page",
+  "sourceReviewDate": "2026-11-25",
+  "revisions": {
+    "KittyCAD/documentation": "7ef08f31fb1d51e40941bd226048e1b24e8d6309",
+    "KittyCAD/modeling-app": "6d9115b01dced7557035def5a9e17112ba810152"
+  },
+  "sourceFiles": [
+    {
+      "key": "featureTemplate",
+      "path": "proof-of-concept/composable-style-guide/manual/templates/feature-overview-template.mdx",
+      "sha256": "4d9a03b643aa4f384a3639b435ec571a27b0321acca5f1a6fbb201082f78ed38"
+    },
+    {
+      "key": "howToTemplate",
+      "path": "proof-of-concept/composable-style-guide/manual/templates/how-to-guide-template.mdx",
+      "sha256": "549f8266de022c129938978afec167fb8662e72047dc3d6b05e3602ab5c8f598"
+    },
+    {
+      "key": "applicationGlossary",
+      "path": "proof-of-concept/composable-style-guide/generated/application-terminology.mdx",
+      "sha256": "1b23196bfbb07a402e7b4026cacda313e312c688a43c1634baf86e60698cb3e1"
+    },
+    {
+      "key": "kclGlossary",
+      "path": "proof-of-concept/composable-style-guide/generated/kcl-terminology.mdx",
+      "sha256": "e7302911cc93aa56e15ddea8517ca484a675c0ae0f42ec35262aeb08a54c169b"
+    },
+    {
+      "key": "metadataReference",
+      "path": "proof-of-concept/composable-style-guide/generated/metadata-reference.mdx",
+      "sha256": "b083973c6c5be25725f7acd42a816fca7bb1d74a549e3e883d02ddf3947fd21b"
+    },
+    {
+      "key": "sourceOwnership",
+      "path": "proof-of-concept/composable-style-guide/manual/documentation-source-ownership.mdx",
+      "sha256": "7a3ef489f63787c59e587d1b501796dd0925522290ec3be487537408114f2756"
+    },
+    {
+      "key": "validationCommands",
+      "path": "proof-of-concept/composable-style-guide/manual/validation-commands.mdx",
+      "sha256": "46d2952303e278af752ae356b54d565c4fc653a0cce9791fa4ec6abf0e4433d5"
+    },
+    {
+      "key": "documentationComponents",
+      "path": "proof-of-concept/composable-style-guide/manual/documentation-components.mdx",
+      "sha256": "1dc940bb3e203998d8e78bdc2b734ede67c931831cac83cb5bef1402f9a2d1ae"
+    },
+    {
+      "key": "imagesAndScreenshots",
+      "path": "proof-of-concept/composable-style-guide/manual/images-and-screenshots.mdx",
+      "sha256": "c2eb8e2a256ee96f7464e20edfc8ec8f2f46f124fe5f9e3d18c93e4a396d2d05"
+    },
+    {
+      "key": "guideArchitecture",
+      "path": "proposals/style-guide-information-architecture.md",
+      "sha256": "01d1cc2da65fa4cc52f0cb881d7988a989b620c8a918769df04b56ba2830f589"
+    },
+    {
+      "key": "existingExamples",
+      "path": "proof-of-concept/existing-documentation-examples.md",
+      "sha256": "9d1207f4ccbc7ff7edad9a9b5df76f9208b7d6db810e1bf7f2a7a19240bfdf11"
+    },
+    {
+      "key": "beforeAfterExamples",
+      "path": "proof-of-concept/before-and-after-examples.md",
+      "sha256": "e18c6d179d734f8844619fface0c7e9daad03936f67df330341ce352053f9300"
+    },
+    {
+      "key": "pageNarrative",
+      "path": "portfolio/case-study.md",
+      "sha256": "927f78260f15ac02280090de1acd18dc01109c33a3d73f2cc89506e4a16d4a28"
+    },
+    {
+      "key": "guideManifest",
+      "path": "proof-of-concept/composable-style-guide/generated/source-manifest.json",
+      "sha256": "c5182862263a8b08345aece4cad645b0c856d46c1ea4e3d2b2a521e1411f21b4"
+    }
+  ],
+  "applicationGlossary": [
+    {
+      "term": "Home",
+      "definition": "The interface within Design Studio where users can choose which project to open, and can create new ones. It consists of a Top Bar, Project Browser, and Status Bar."
+    },
+    {
+      "term": "Project Browser",
+      "definition": "The element found in the middle of the Home interface. It shows projects available to be opened in an area on the right, and a sidebar on the left with action buttons to create blank, generated, or sample projects."
+    }
+  ],
+  "kclGlossary": [
+    {
+      "group": "Sketching",
+      "term": "Sketch",
+      "definition": "A collection of two-dimensional geometry on a plane or face. A sketch may contain open curves, closed boundaries, and construction geometry.",
+      "avoid": "Profile or region for the entire sketch"
+    },
+    {
+      "group": "Sketching",
+      "term": "Sketch block",
+      "definition": "A KCL construct that declares a sketch's segments and constraints together on a plane or face.",
+      "avoid": null
+    },
+    {
+      "group": "Sketching",
+      "term": "Segment",
+      "definition": "An individual geometric element in a sketch, such as a point, line, arc, circle, or spline.",
+      "avoid": "Edge for sketch geometry"
+    },
+    {
+      "group": "Sketching",
+      "term": "Construction geometry",
+      "definition": "Sketch geometry used as a reference for constraints or positioning, excluded from region boundaries.",
+      "avoid": null
+    },
+    {
+      "group": "Sketching",
+      "term": "Region",
+      "definition": "A selected area enclosed by a closed boundary in a sketch, used as input to a modeling operation. A sketch may provide several distinct regions.",
+      "avoid": "Sketch for a selected area"
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Body",
+      "definition": "A three-dimensional modeling object that may be a solid body or a surface body.",
+      "avoid": "Solid when a surface body is also possible"
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Solid body",
+      "definition": "A body whose boundary encloses a volume.",
+      "avoid": null
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Surface body",
+      "definition": "A body made of surfaces without an enclosed volume.",
+      "avoid": null
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Face",
+      "definition": "A bounded surface belonging to a body. A face may be planar or curved.",
+      "avoid": null
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Edge",
+      "definition": "A boundary curve of a body's face.",
+      "avoid": "Segment for body topology"
+    },
+    {
+      "group": "Bodies and topology",
+      "term": "Plane",
+      "definition": "A flat reference surface with an origin and orientation in three-dimensional space, used to position sketches.",
+      "avoid": null
+    }
+  ],
+  "metadataFields": [
+    {
+      "Field": "title",
+      "Type": "string",
+      "Required": "Yes",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "The title of the tutorial, for SEO and heading use."
+    },
+    {
+      "Field": "excerpt",
+      "Type": "string",
+      "Required": "Yes",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "The excerpt of the tutorial, for SEO and preview text use."
+    },
+    {
+      "Field": "langs",
+      "Type": "list",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "go, ts, py, rs",
+      "Technical description": "The programming languages the tutorial is available in."
+    },
+    {
+      "Field": "tags",
+      "Type": "list",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "The tags of the tutorial, for SEO and filtering use."
+    },
+    {
+      "Field": "sidebarPosition",
+      "Type": "number",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "The position of the doc in the sidebar. The lower the number, the higher the position."
+    },
+    {
+      "Field": "subtitle",
+      "Type": "string",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "Subtitle for the doc, used in the page body."
+    },
+    {
+      "Field": "layout",
+      "Type": "enum",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "manual",
+      "Technical description": "The layout of the page."
+    },
+    {
+      "Field": "synonyms",
+      "Type": "list",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "—",
+      "Technical description": "Synonyms of the primary term."
+    },
+    {
+      "Field": "domains",
+      "Type": "list",
+      "Required": "No",
+      "Default": "—",
+      "Allowed values": "software-engineering, hardware-engineering",
+      "Technical description": "Subject domain(s) of the primary term."
+    }
+  ],
+  "ownershipRows": [
+    {
+      "Documentation": "Zoo Design Studio product pages",
+      "Published or downstream location": "KittyCAD/documentation/content/pages/docs/zoo-design-studio/**",
+      "Authoritative source": "Same path in KittyCAD/documentation",
+      "Action": "Edit the page in the documentation repository."
+    },
+    {
+      "Documentation": "KCL language guides",
+      "Published or downstream location": "KittyCAD/documentation/content/pages/docs/kcl-lang/**",
+      "Authoritative source": "KittyCAD/modeling-app/docs/kcl-lang/**",
+      "Action": "Edit modeling-app; let its workflow update the mirror."
+    },
+    {
+      "Documentation": "KCL settings pages",
+      "Published or downstream location": "KCL language guide mirror",
+      "Authoritative source": "Settings definitions in KittyCAD/modeling-app/rust/kcl-lib",
+      "Action": "Edit the settings definition and use the owner workflow."
+    },
+    {
+      "Documentation": "KCL standard-library reference",
+      "Published or downstream location": "KittyCAD/documentation/content/pages/docs/kcl-std/**",
+      "Authoritative source": "Doc comments in KittyCAD/modeling-app/rust/kcl-lib/std/**",
+      "Action": "Edit the doc comment and regenerate the reference."
+    },
+    {
+      "Documentation": "KCL test output",
+      "Published or downstream location": "KittyCAD/documentation/content/kcl-test-outputs/**",
+      "Authoritative source": "KittyCAD/modeling-app/rust/kcl-lib/tests/outputs/**",
+      "Action": "Change the owner source or test. Do not patch the mirror."
+    },
+    {
+      "Documentation": "CLI manual command pages",
+      "Published or downstream location": "KittyCAD/documentation/content/pages/docs/cli/manual/zoo*.md",
+      "Authoritative source": "KittyCAD/cli command source and generator",
+      "Action": "Edit the command source and regenerate the manual."
+    },
+    {
+      "Documentation": "CLI manual landing page",
+      "Published or downstream location": "KittyCAD/documentation/content/pages/docs/cli/manual/index.md",
+      "Authoritative source": "Same path in KittyCAD/documentation",
+      "Action": "Edit the handwritten landing page."
+    },
+    {
+      "Documentation": "Generated API reference",
+      "Published or downstream location": "Published API routes",
+      "Authoritative source": "Separate source not identified in the reviewed public repositories",
+      "Action": "Confirm the owner before an edit. Do not infer the source."
+    }
+  ],
+  "validationRows": [
+    {
+      "Command": "npm ci",
+      "Current source": "Repository lockfile and contributor instructions",
+      "What it checks": "Installs the locked dependency versions."
+    },
+    {
+      "Command": "npm run build",
+      "Current source": "package.json and AGENTS.md",
+      "What it checks": "Builds Contentlayer content and rejects malformed, missing, incompatible, or unknown metadata."
+    },
+    {
+      "Command": "npm run test:metadata",
+      "Current source": "package.json and metadata test source",
+      "What it checks": "Runs valid and invalid metadata regression cases."
+    },
+    {
+      "Command": "npm run check:images",
+      "Current source": "package.json and image check source",
+      "What it checks": "Runs image tests and compares frame aspect values with source assets."
+    }
+  ],
+  "componentRows": [
+    {
+      "Component": "FramedImage",
+      "Existing use": "Project Libraries, Cloud Sync, and other product pages",
+      "Information it presents": "A framed image with a source-accurate aspect value and text alternative",
+      "Contributor action": "Follow [Images and Screenshots](./images-and-screenshots.mdx)."
+    },
+    {
+      "Component": "ZoomableImage",
+      "Existing use": "Public documentation content and repository image guidance",
+      "Information it presents": "A preview that keeps the source proportions and can use a frame accent",
+      "Contributor action": "Use only properties that the repository guidance confirms."
+    },
+    {
+      "Component": "DocCard",
+      "Existing use": "Engine API",
+      "Information it presents": "One named next step with a destination and short description",
+      "Contributor action": "Use for a small set of clear next actions."
+    },
+    {
+      "Component": "DocCardGrid",
+      "Existing use": "Engine API",
+      "Information it presents": "A group of related DocCard next steps",
+      "Contributor action": "Keep each card's destination distinct."
+    }
+  ],
+  "templates": {
+    "feature": "---\ntitle: Feature name\nexcerpt: State what the reader can understand or do.\n# Optional numeric field:\n# sidebarPosition: 2\n---\n\n[Define the feature in one or two sentences. State its purpose and scope.]\n\n[Optional image. Use a purpose-specific text alternative and source-accurate aspect.]\n\n## What You Can Do\n\n- [Capability that is available now.]\n- [Capability that is available now.]\n\n## How It Works\n\n[Explain the minimum model that a reader needs. Link to a detailed concept instead of copying it.]\n\n## [Primary Task]\n\n1. [Use the exact interface label or command.]\n2. [State the next action.]\n3. [State the expected result.]\n\n## Limits and Data Effects\n\n- [State a current limit.]\n- [For move or delete actions, state local and remote effects and recovery.]\n\n## Common Questions\n\n### [Question from existing user evidence]\n\n[Answer only the question. Link to the authoritative detail when necessary.]\n\n## Next Steps\n\n- [Task or quickstart]\n- [Reference]\n\n## Related\n\n- [Related concept]\n- [Related task]",
+    "howTo": "---\ntitle: Verb + object\nexcerpt: State the result of the task.\n# Optional numeric field:\n# sidebarPosition: 2\n---\n\n[State the goal and expected result in one or two sentences.]\n\n## Before You Begin\n\n- [Prerequisite that can block the task.]\n- [Required account, access, file state, or tool.]\n- [When applicable, explain the important consequences and recovery options before the affected action.]\n\n## [Complete the Task]\n\n1. [Start location and exact control or command.]\n2. [Next action.]\n3. [Decision or value, if applicable.]\n4. [Final action.]\n\n## Verify the Result\n\n[State the visible status, output, or other check that confirms success.]\n\n## If You Need to Undo the Change\n\n[State whether undo is available. State local and remote effects. Give the recovery action.]\n\n## Troubleshooting\n\n### [Visible error or state]\n\n[Explain the cause that the source confirms and the next safe action.]\n\n## Related\n\n- [Required concept]\n- [Next task]"
+  },
+  "sourceLinks": {
+    "documentationOwnership": "https://github.com/KittyCAD/documentation/blob/7ef08f31fb1d51e40941bd226048e1b24e8d6309/README.md#L8-L25",
+    "applicationGlossary": "https://github.com/KittyCAD/modeling-app/blob/6d9115b01dced7557035def5a9e17112ba810152/src/GLOSSARY.md",
+    "kclGlossary": "https://github.com/KittyCAD/modeling-app/blob/6d9115b01dced7557035def5a9e17112ba810152/rust/GLOSSARY.md",
+    "metadataSchema": "https://github.com/KittyCAD/documentation/blob/7ef08f31fb1d51e40941bd226048e1b24e8d6309/contentlayer.config.js#L75-L140",
+    "imageGuidance": "https://github.com/KittyCAD/documentation/blob/7ef08f31fb1d51e40941bd226048e1b24e8d6309/README.md#L36-L54"
+  }
+}

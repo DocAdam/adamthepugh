@@ -4,9 +4,9 @@ This repository contains the source for [adamthepugh.com](https://adamthepugh.co
 
 The active site is in `site/`. The `archive/` directory contains preserved legacy material. It is visible in the public GitHub repository, but it is not built into the website. Do not use it as active site content.
 
-## Published structure
+## Site structure
 
-The sitemap contains these 10 canonical pages:
+The sitemap lists these 10 portfolio pages.
 
 - [Home](https://adamthepugh.com/): Professional focus, featured work, working method, and contact links.
 - [Work](https://adamthepugh.com/work/): The grouped index for products, publications, enterprise documentation systems, prototypes, and public GitHub activity.
@@ -18,6 +18,8 @@ The sitemap contains these 10 canonical pages:
 - [Analytics and reporting](https://adamthepugh.com/work/documentation-analytics/): A SharePoint tracking system, seven Tableau dashboards, and four dashboard examples for documentation work across more than 400 internal products.
 - [Tooling and automation](https://adamthepugh.com/work/documentation-tooling/): Internal tools and tests for repeated documentation workflow problems.
 - [Experience](https://adamthepugh.com/experience/): Role history, selected results, leadership scope, and Vinyl Junction work.
+
+The build includes the independent Zoo proposal at the direct route `/zoo/`. The page uses `noindex` and stays outside main navigation and the sitemap.
 
 The site has no public About page. Home contains the useful working-method content. `site/static/llms.txt` contains the longer professional profile and background information. Education information does not include a graduation year.
 
@@ -34,8 +36,8 @@ adamthepugh/
 ├── images/                   # legacy image sources; repository only
 ├── site/
 │   ├── docs/                 # 10 active Markdown documents
-│   ├── scripts/              # link, overview, route, and sitemap checks
-│   ├── src/                  # components and styles
+│   ├── scripts/              # link, overview, route, sitemap, and Zoo content-sync checks
+│   ├── src/                  # components, pages, generated proposal data, and styles
 │   ├── static/               # résumé, images, short link, domain file, and crawl guidance
 │   ├── docusaurus.config.js  # site and navigation configuration
 │   ├── route-contract.cjs    # canonical routes and direct legacy redirects
@@ -72,7 +74,7 @@ The checks enforce these rules:
 - Site-navigation links between canonical pages must use the final canonical routes. The tracked Good Doc Jobs outbound link is the documented exception.
 - A legacy route must redirect directly to its final canonical route. Redirect chains are not permitted.
 - The Work index must contain every active Work page once, in sidebar order.
-- The sitemap must contain the exact 10 canonical URLs. It must not contain legacy `/docs/` URLs.
+- The sitemap must contain the exact 10 portfolio URLs. It excludes legacy `/docs/` routes and `/zoo/`.
 - The static Euler `.html` compatibility route must point directly to its final page.
 - The static `/jobs/` page must use `noindex`, use the expected canonical URL and Sheet destination, contain no meta refresh, and stay out of the sitemap.
 
@@ -94,7 +96,7 @@ Do not add a meta-refresh redirect to this page. The rendered-link checker rejec
 
 ## Route maintenance
 
-`site/route-contract.cjs` is the route authority. It contains the 10 canonical routes, the legacy route groups, and the separate Euler `.html` compatibility route. `site/docusaurus.config.js` gives the redirect groups to the official Docusaurus client-redirects plugin.
+`site/route-contract.cjs` defines the 10 sitemap routes, the direct Zoo proposal route, the legacy route groups, and the Euler `.html` compatibility route. `site/docusaurus.config.js` gives the redirect groups to the official Docusaurus client-redirects plugin.
 
 When a public route changes:
 
@@ -110,6 +112,20 @@ The sitemap excludes all `/docs/**` compatibility routes. The redirect files exi
 Canonical content must link directly to the final `/work/` routes for site navigation. Legacy `/docs/case-studies/` paths can appear only in the route contract, the static Euler compatibility file, redirect tests, and historical audit material. Related public projects must also use the final `/work/` URLs. Keep the legacy redirects after the known inbound links are updated because old bookmarks and untracked external links can still use them.
 
 The tracked `https://adamthepugh.com/jobs/` outbound link is the only content-link exception. Use it only for links that open the public Good Doc Jobs Sheet. Do not use it for the Good Doc Jobs overview page or site navigation.
+
+## Zoo proposal content reuse
+
+The `/zoo/` page uses a generated snapshot from the completed source material in the separate `invisible-lint` repository. The page does not read a network service at runtime.
+
+The source remains under `docs/case-studies/zoo/standards-discovery/` in `invisible-lint`. The sync step reads the approved manual pages, generated glossary pages, generated metadata reference, templates, guide architecture, documentation examples, page narrative, and source manifest. It writes `site/src/data/zoo-proposal.generated.json` and records a SHA-256 hash for each input.
+
+With the two repositories in sibling directories, run this command from `site/`:
+
+```sh
+npm run sync:zoo
+```
+
+For another checkout location, set `ZOO_CASE_STUDY_ROOT` to the absolute `standards-discovery` directory before the command. Review the generated difference before publication. The generated snapshot does not replace the source files or change their ownership.
 
 ## Content and résumé maintenance
 

@@ -11,6 +11,8 @@ const canonicalRoutes = [
   '/experience/',
 ];
 
+const zooProposalRoute = '/zoo/';
+
 const redirectGroups = [
   {
     to: '/',
@@ -90,4 +92,4 @@ const staticRedirectMap = new Map([
   ['/docs/case-studies/euler-documentation-prototype.html', '/work/euler-documentation-prototype/'],
 ]);
 
-module.exports = {canonicalRoutes, redirectGroups, redirectMap, staticRedirectMap};
+module.exports = {canonicalRoutes, zooProposalRoute, redirectGroups, redirectMap, staticRedirectMap};

@@ -3,6 +3,7 @@ const path = require('node:path');
 const {parse} = require('parse5');
 const {
   canonicalRoutes,
+  zooProposalRoute,
   redirectMap,
   staticRedirectMap,
 } = require('../route-contract.cjs');
@@ -38,7 +39,7 @@ function sitemapUrls(file) {
   return [...fs.readFileSync(file, 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
 }
 
-function jobsRedirectMetadata(file) {
+function pageMetadata(file) {
   const metadata = {noindex: false, canonical: undefined};
   function visit(node) {
     const attrs = Object.fromEntries((node.attrs || []).map(({name, value}) => [name, value]));
@@ -79,7 +80,7 @@ function checkBuiltRoutes({outDir, siteUrl}) {
     errors.push(`${jobsRedirect.route}: static redirect page is missing: ${jobsFile}`);
   } else {
     const source = fs.readFileSync(jobsFile, 'utf8');
-    const metadata = jobsRedirectMetadata(jobsFile);
+    const metadata = pageMetadata(jobsFile);
     if (!metadata.noindex) errors.push(`${jobsRedirect.route}: static redirect page must use robots noindex`);
     if (metadata.canonical !== jobsRedirect.canonical) {
       errors.push(`${jobsRedirect.route}: expected canonical ${jobsRedirect.canonical}, found ${metadata.canonical || 'none'}`);
@@ -94,6 +95,18 @@ function checkBuiltRoutes({outDir, siteUrl}) {
   if (actualUrls.includes(new URL(jobsRedirect.route, siteUrl).href)) {
     errors.push(`${jobsRedirect.route}: static redirect page must be excluded from the sitemap`);
   }
+
+  const zooFile = routeFile(outDir, zooProposalRoute);
+  const zooUrl = new URL(zooProposalRoute, siteUrl).href;
+  if (!fs.existsSync(zooFile)) {
+    errors.push(`${zooProposalRoute}: direct-link page is missing: ${zooFile}`);
+  } else {
+    const metadata = pageMetadata(zooFile);
+    if (!metadata.noindex) errors.push(`${zooProposalRoute}: direct-link page must use robots noindex`);
+    if (metadata.canonical !== zooUrl) errors.push(`${zooProposalRoute}: expected canonical ${zooUrl}, found ${metadata.canonical || 'none'}`);
+    if (refreshTarget(zooFile) !== undefined) errors.push(`${zooProposalRoute}: direct-link page must not redirect`);
+  }
+  if (actualUrls.includes(zooUrl)) errors.push(`${zooProposalRoute}: direct-link page must be excluded from the sitemap`);
 
   const allRedirects = new Map([...redirectMap, ...staticRedirectMap]);
   const redirectSources = new Set([...allRedirects.keys()].map((source) => new URL(source, siteUrl).href));
