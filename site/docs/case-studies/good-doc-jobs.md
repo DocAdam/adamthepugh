@@ -61,6 +61,22 @@ Technical communicators must often search several job boards, remove repeated re
 
 Good Doc Jobs is the public reading and filtering experience. Public Job Feed keeps the source, review, validation, and publication work separate from that experience. This structure lets me improve the operating process without adding that complexity to the reader-facing list.
 
+## ISTC Meets Adam Pugh {#istc-talk}
+
+I spoke with the Institute of Scientific and Technical Communicators (ISTC) about why I built Good Doc Jobs for technical writers. In the talk, I explain how I use Public Job Feed to find and check job postings for the spreadsheet.
+
+<iframe
+  className="talk-video"
+  src="https://www.youtube-nocookie.com/embed/9-QXdEsfAZM"
+  title="ISTC Meets Adam Pugh: Building Good Doc Jobs"
+  loading="lazy"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allow="encrypted-media; picture-in-picture"
+  allowFullScreen
+/>
+
+<a href="https://www.youtube.com/watch?v=9-QXdEsfAZM" target="_blank" rel="noopener noreferrer">Watch the talk on YouTube ↗</a> (33 min 48 sec).
+
 ## Source-to-publication workflow
 
 <ol className="project-steps">

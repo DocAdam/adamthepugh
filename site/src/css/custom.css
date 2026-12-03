@@ -483,6 +483,14 @@ html {
   min-width: 44rem;
 }
 
+.talk-video {
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+  margin-bottom: 0.75rem;
+  width: 100%;
+}
+
 .publication-gallery {
   display: grid;
   gap: 1rem;
