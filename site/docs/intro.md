@@ -76,25 +76,25 @@ import Head from '@docusaurus/Head';
     <p className="status-label">Independent publication</p>
     <h3>Working Notes</h3>
     <p>I publish practical articles about documentation systems, editorial work, job research, and independent projects.</p>
-    <p><a href="/work/working-notes/">Overview</a> · <a href="https://docadam.substack.com/" target="_blank" rel="noopener noreferrer">Read on Substack ↗</a></p>
+    <p><a href="/work/working-notes/">Working Notes overview</a> · <a href="https://docadam.substack.com/" target="_blank" rel="noopener noreferrer">Read on Substack ↗</a></p>
   </article>
   <article className="work-item">
     <p className="status-label">Open-data product</p>
     <h3>Good Doc Jobs</h3>
     <p>I maintain a free database of technical writing and documentation-related jobs and a public source pipeline that supports collection, review, validation, and publication.</p>
-    <p><a href="/work/good-doc-jobs/">Overview</a> · <a href="https://adamthepugh.com/jobs/" target="_blank" rel="noopener noreferrer">Browse database ↗</a> · <a href="/work/good-doc-jobs/#istc-talk">Watch the ISTC talk</a></p>
+    <p><a href="/work/good-doc-jobs/">Good Doc Jobs overview</a> · <a href="https://adamthepugh.com/jobs/" target="_blank" rel="noopener noreferrer">Browse database ↗</a> · <a href="/work/good-doc-jobs/#istc-talk">Watch the ISTC talk</a></p>
   </article>
   <article className="work-item">
     <p className="status-label">Enterprise documentation system</p>
     <h3>Migrations and information architecture</h3>
     <p>I led a four-person team that migrated 101 product-documentation wikis and consolidated 1,157 source pages into 469 destination pages.</p>
-    <p><a href="/work/documentation-migrations/">Overview</a></p>
+    <p><a href="/work/documentation-migrations/">Documentation migrations overview</a></p>
   </article>
   <article className="work-item">
     <p className="status-label">Independent prototype</p>
     <h3>Euler documentation prototype</h3>
     <p>A working proposal that adds task context, prerequisites, outcomes, and a maintenance model to public Model Context Protocol (MCP) source material.</p>
-    <p><a href="/work/euler-documentation-prototype/">Overview</a> · <a href="https://docadam.github.io/docs-operating-system/euler/" target="_blank" rel="noopener noreferrer">Live prototype ↗</a> · <a href="https://github.com/DocAdam/docs-operating-system" target="_blank" rel="noopener noreferrer">GitHub source ↗</a></p>
+    <p><a href="/work/euler-documentation-prototype/">Euler prototype overview</a> · <a href="https://docadam.github.io/docs-operating-system/euler/" target="_blank" rel="noopener noreferrer">Live prototype ↗</a> · <a href="https://github.com/DocAdam/docs-operating-system" target="_blank" rel="noopener noreferrer">GitHub source ↗</a></p>
   </article>
 </div>
 

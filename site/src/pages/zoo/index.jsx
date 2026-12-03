@@ -704,17 +704,17 @@ function TemplatePreview({templateId}) {
     return (
       <div className={styles.renderedTemplate}>
         <p className={styles.eyebrow}>Feature overview preview</p>
-        <h4>Feature name</h4>
+        <h3>Feature name</h3>
         <p>Define the feature in one or two sentences. State its purpose and scope.</p>
-        <h5>What You Can Do <em>Optional</em></h5>
+        <h4>What You Can Do <em>Optional</em></h4>
         <ul><li>Current capability</li><li>Current capability</li></ul>
-        <h5>How It Works <em>Optional</em></h5>
+        <h4>How It Works <em>Optional</em></h4>
         <p>Explain only the model that the reader needs.</p>
-        <h5>Primary Task <em>Optional</em></h5>
+        <h4>Primary Task <em>Optional</em></h4>
         <ol><li>Use the exact interface label.</li><li>State the next action.</li><li>State the expected result.</li></ol>
-        <h5>Limits and Data Effects <em>Optional</em></h5>
+        <h4>Limits and Data Effects <em>Optional</em></h4>
         <p>Put move, delete, and recovery information near the action.</p>
-        <h5>Related</h5>
+        <h4>Related</h4>
         <ul><li>Related concept</li><li>Related task</li></ul>
       </div>
     );
@@ -722,15 +722,15 @@ function TemplatePreview({templateId}) {
   return (
     <div className={styles.renderedTemplate}>
       <p className={styles.eyebrow}>How-to guide preview</p>
-      <h4>Verb + object</h4>
+      <h3>Verb + object</h3>
       <p>State the goal and expected result in one or two sentences.</p>
-      <h5>Before You Begin</h5>
+      <h4>Before You Begin</h4>
       <ul><li>Blocking prerequisite</li><li>Required access or file state</li></ul>
-      <h5>Complete the Task</h5>
+      <h4>Complete the Task</h4>
       <ol><li>Give the start location and exact control.</li><li>State the next action.</li><li>State the final action.</li></ol>
-      <h5>Verify the Result</h5>
+      <h4>Verify the Result</h4>
       <p>State the visible status, output, or other success check.</p>
-      <h5>If You Need to Undo the Change <em>Optional</em></h5>
+      <h4>If You Need to Undo the Change <em>Optional</em></h4>
       <p>State availability, local and remote effects, and the recovery action.</p>
     </div>
   );

@@ -84,6 +84,14 @@ The build stops when one of these checks fails. The checks do not request extern
 npm run serve
 ```
 
+### Check keyboard and mobile access
+
+- On Good Doc Jobs, open the mobile menu with Enter. Focus should move to **Close navigation bar**. Use Tab and Shift+Tab to move through each menu panel. Escape and the close button should return focus to the menu button.
+- Use Space and Enter on a sidebar category. Check that its links appear and disappear and that the page stays in place. On mobile, check that **On this page** reports its expanded or collapsed state.
+- In the light and dark themes, check that the footer links, current breadcrumb, and selected sidebar text have a contrast ratio of at least 4.5:1 against their backgrounds.
+- At a viewport width of 320 CSS pixels, check that the ISTC player fits the page and is at least 200 pixels high. Use the keyboard to enter and leave the player.
+- In the browser accessibility tree, check that the header home link reads **Adam Pugh** once. Each Featured work overview link should name its project. On the Zoo page, both rendered template previews should start with a level-three heading under **Reusable Documentation Templates**.
+
 ## Analytics and the Good Doc Jobs short link
 
 The Docusaurus classic preset loads GA4 measurement ID `G-TVTVVNE6PR` on generated pages. The configuration enables IP anonymization.

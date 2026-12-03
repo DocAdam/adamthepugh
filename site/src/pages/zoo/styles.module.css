@@ -585,19 +585,19 @@
   padding: clamp(1.5rem, 4vw, 2.5rem);
 }
 
-.renderedTemplate h4 {
+.renderedTemplate h3 {
   font-size: 2rem;
   margin: 0 0 0.75rem;
 }
 
-.renderedTemplate h5 {
+.renderedTemplate h4 {
   border-top: 1px solid var(--zoo-line);
   font-size: 1.1rem;
   margin: 1.6rem 0 0.55rem;
   padding-top: 1rem;
 }
 
-.renderedTemplate h5 em {
+.renderedTemplate h4 em {
   color: var(--zoo-muted);
   font-size: 0.72rem;
   font-style: normal;

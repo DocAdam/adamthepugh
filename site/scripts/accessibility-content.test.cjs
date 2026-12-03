@@ -18,7 +18,13 @@ test('keeps key navigation and image links consistent', () => {
   const analytics = fs.readFileSync(path.join(siteDir, 'docs', 'case-studies', 'analytics-and-reporting.md'), 'utf8');
 
   assert.doesNotMatch(home, />Read the project<\/a>/);
-  assert.equal((home.match(/href="\/work\/[^"]+\/">Overview<\/a>/g) || []).length, 4);
+  const overviewLinks = [...home.matchAll(/href="(\/work\/[^"]+\/)">([^<]*overview)<\/a>/gi)];
+  assert.deepEqual(overviewLinks.map(([, href, label]) => [href, label]), [
+    ['/work/working-notes/', 'Working Notes overview'],
+    ['/work/good-doc-jobs/', 'Good Doc Jobs overview'],
+    ['/work/documentation-migrations/', 'Documentation migrations overview'],
+    ['/work/euler-documentation-prototype/', 'Euler prototype overview'],
+  ]);
   assert.match(home, /public Model Context Protocol \(MCP\) source material/);
 
   assert.doesNotMatch(analytics, />View full size\.<\/a>/);

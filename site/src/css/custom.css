@@ -67,6 +67,20 @@ html {
   border-right: 1px solid var(--ifm-toc-border-color);
 }
 
+[data-theme='light'] {
+  --ifm-breadcrumb-color-active: var(--ifm-color-primary-dark);
+  --ifm-menu-color-active: var(--ifm-color-primary-dark);
+}
+
+button.menu__link {
+  gap: var(--ifm-menu-link-padding-vertical);
+  text-align: start;
+}
+
+button.menu__link--sublist-caret::after {
+  margin-inline-start: auto;
+}
+
 .menu__link,
 .table-of-contents__link {
   font-size: 0.875rem;
@@ -488,6 +502,7 @@ html {
   border: 0;
   display: block;
   margin-bottom: 0.75rem;
+  min-height: 200px;
   width: 100%;
 }
 
@@ -566,6 +581,12 @@ html {
   flex-wrap: wrap;
   gap: 0.45rem;
   justify-content: center;
+}
+
+.footer__simple a {
+  color: var(--ifm-footer-link-color);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
 }
 
 @media (max-width: 996px) {

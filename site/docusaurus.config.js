@@ -72,7 +72,7 @@ const config = {
     navbar: {
       title: 'Adam Pugh',
       logo: {
-        alt: 'Adam Pugh',
+        alt: '',
         src: 'img/logo.svg',
         href: '/',
         target: '_self',
